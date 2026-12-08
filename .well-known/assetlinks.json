@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.testcamp.joinup",
+      "sha256_cert_fingerprints": [
+        "27:60:4F:80:08:4B:08:B6:E0:0D:3E:81:D3:5D:69:EA:70:CD:8E:31:20:94:AE:E2:B2:57:0F:91:11:3C:08:42",
+        "80:70:B6:0B:96:30:91:45:4F:2A:43:DD:DB:05:17:63:62:4C:FD:1A:94:45:2D:D6:C8:76:88:5E:60:D2:05:92",
+        "59:14:39:44:50:26:BE:22:06:7B:FF:A7:2F:59:A4:FF:81:D7:46:36:AB:FA:8D:2A:73:37:44:48:A8:FB:8B:E7"
+      ]
+    }
+  }
+]
