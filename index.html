@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src data:; form-action 'none'; base-uri 'none';">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="JoinUp — organize real-world hangouts with the people you choose. Say what you're up for, people join, it locks in, you meet. Coming to iPhone.">
+<meta name="description" content="JoinUp — organize real-world hangouts with the people you choose. Say what you're up for, people join, it locks in, you meet. For iPhone and Android.">
 <meta name="theme-color" content="hsl(220, 25%, 7%)" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="JoinUp — real plans with the people you choose">
@@ -167,10 +167,10 @@ a:focus-visible, button:focus-visible {
 }
 .badge .dot {
   width: 8px; height: 8px; border-radius: 50%;
-  background: var(--forming); flex: none;
+  background: var(--primary); flex: none;
 }
 .hero h1 {
-  font-size: clamp(2.6rem, 7.2vw, 4.9rem);
+  font-size: min(clamp(2.6rem, 7.2vw, 4.9rem), 17.5vw);
   line-height: 1.04;
   margin: 26px auto 22px;
   max-width: 15ch;
@@ -194,6 +194,9 @@ a:focus-visible, button:focus-visible {
   box-shadow: 0 8px 28px -10px color-mix(in srgb, var(--c2) 60%, transparent);
 }
 .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 34px -10px color-mix(in srgb, var(--c2) 70%, transparent); }
+.stores { margin-bottom: 14px; }
+.stores .btn { flex: 1 1 9.5rem; max-width: 15rem; justify-content: center; text-align: center; }
+.stores small { display: block; font-size: 0.8rem; font-weight: 400; }
 .btn-secondary { border: 1px solid var(--border); color: var(--fg); }
 .btn-secondary:hover { border-color: var(--muted); transform: translateY(-2px); }
 
@@ -275,7 +278,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
 .privacy-strip a { font-weight: 600; text-decoration: none; white-space: nowrap; }
 .privacy-strip a:hover { text-decoration: underline; }
 
-/* Pre-launch */
+/* Where we are */
 .prelaunch .inner {
   border: 1px solid var(--border); border-radius: 28px;
   padding: clamp(36px, 6vw, 64px);
@@ -360,11 +363,15 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
   <!-- ── Hero ─────────────────────────────────────────────────────────── -->
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="wrap">
-      <span class="badge"><span class="dot" aria-hidden="true"></span>Pre-launch &middot; Coming to iPhone</span>
+      <span class="badge"><span class="dot" aria-hidden="true"></span>Out now in the United States</span>
       <h1 id="hero-title">Something to do. People to do it with.</h1>
       <p class="lead">JoinUp turns &ldquo;anyone up for it?&rdquo; into a real plan. <strong>Say what you&rsquo;re up for</strong>, the people you choose join in, and when enough are in, it locks. Real hangouts, in the real world.</p>
+      <div class="cta-row stores">
+        <a class="btn btn-primary" href="https://apps.apple.com/us/app/id6794443634"><span><small>For iPhone</small> App Store</span></a>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.testcamp.joinup"><span><small>For Android</small> Google Play</span></a>
+      </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#how">See how it works</a>
+        <a class="btn btn-secondary" href="#how">See how it works</a>
         <a class="btn btn-secondary" href="mailto:support@joinup.com">Get in touch</a>
       </div>
 
@@ -462,7 +469,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
             </svg>
           </div>
           <h3>The people you choose join</h3>
-          <p>Your Joinup shows up for the people you choose. Whoever&rsquo;s in taps join &mdash; you see the count fill up as it happens.</p>
+          <p>Your Joinup shows up for the people you choose. Whoever&rsquo;s in taps Accept &mdash; you see the count fill up as it happens.</p>
         </li>
         <li class="step">
           <span class="num">03</span>
@@ -518,7 +525,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
             </svg>
           </div>
           <h3>Photo check &mdash; when a plan reaches strangers</h3>
-          <p>Plans with friends and contacts need nothing beyond a phone number and a birthday. When someone hosts or joins a plan that people outside their contacts can find, JoinUp will ask for a short live selfie first. Verifying an ID will be optional.</p>
+          <p>Plans with friends and contacts need nothing beyond a phone number, a name and a birthday. When someone hosts or joins a plan that people outside their contacts can find, JoinUp will ask for a short live selfie first. No check runs today.</p>
         </div>
         <div class="safety-card">
           <div class="icon" aria-hidden="true">
@@ -528,7 +535,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
             </svg>
           </div>
           <h3>Block and report, built in</h3>
-          <p>Report or block anyone from their profile. Reports are confidential, and a person reviews every one &mdash; removing content and ejecting offenders when a report is substantiated.</p>
+          <p>Report or block anyone from their profile. Reports are confidential, and every one is reviewed. A person decides on bans and serious cases. We remove content and eject offenders when a report is substantiated.</p>
         </div>
       </div>
 
@@ -539,15 +546,15 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
     </div>
   </section>
 
-  <!-- ── Pre-launch ───────────────────────────────────────────────────── -->
+  <!-- ── Where we are ───────────────────────────────────────────────────── -->
   <section class="prelaunch" aria-labelledby="prelaunch-title">
     <div class="wrap">
       <div class="inner">
         <p class="eyebrow">Where we are</p>
-        <h2 class="section-title" id="prelaunch-title">Pre-launch, and we&rsquo;d rather just say so.</h2>
-        <p>JoinUp is being built right now, coming to iPhone. You won&rsquo;t find inflated user counts, invented testimonials, or a fake five-star rating on this page &mdash; <strong>there&rsquo;s nothing to inflate yet, and we don&rsquo;t do that.</strong></p>
-        <p>When it ships, this is where it&rsquo;ll be.</p>
-        <p class="contact">Questions reach a person: <a href="mailto:support@joinup.com">support@joinup.com</a></p>
+        <h2 class="section-title" id="prelaunch-title">On the App Store and Google Play.</h2>
+        <p>JoinUp is out for iPhone and Android in the United States. You won&rsquo;t find inflated user counts, invented testimonials, or a fake five-star rating on this page &mdash; <strong>we don&rsquo;t do that.</strong></p>
+        <p><a href="get.html">Get the app</a></p>
+        <p class="contact">Questions: <a href="mailto:support@joinup.com">support@joinup.com</a></p>
       </div>
     </div>
   </section>
@@ -577,6 +584,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; }
       <nav class="foot-links" aria-label="Footer">
         <div>
           <h4>Product</h4>
+          <a href="get.html">Get the app</a>
           <a href="#how">How it works</a>
           <a href="#safety">Trust &amp; safety</a>
         </div>
