@@ -137,15 +137,15 @@
   </ul>
 
   <h3>How do I change my name?</h3>
-  <p>On Home, tap your account photo at the top, then your name. Tap <strong>Name</strong> to edit it. If you have no profile photo, your initials are drawn on your phone from the name you set, so changing your name changes them.</p>
+  <p>On Home, tap the account icon at the top, then your name. Tap <strong>Name</strong> to edit it. If you have no profile photo, your initials are drawn on your phone from the name you set, so changing your name changes them.</p>
 
   <h3>How do I delete my account?</h3>
   <ol>
-    <li>On Home, tap your account photo at the top.</li>
+    <li>On Home, tap the account icon at the top.</li>
     <li>Scroll to <strong>Danger zone</strong> and tap <strong>Delete account</strong>.</li>
-    <li>Type DELETE, then tap <strong>Permanently delete my account</strong>. Deletion is immediate and permanent.</li>
+    <li>Type DELETE, then tap <strong>Delete my account</strong>. If a hold prevents deletion, the app tells you. Completed deletion is permanent.</li>
   </ol>
-  <p>Deleting your account cancels your Joinups, removes you from rosters, anonymizes your profile, and removes your invites, memberships, and device tokens. Your phone number is cleared from your account record. See the <a href="privacy.html">Privacy Policy</a> for details. No email or phone call is needed for this in-app path — it is fully self-service inside the app. If you no longer have the app installed, you can <a href="delete-account.html">request account deletion without the app</a>.</p>
+  <p>Deleting your account cancels Joinups you organize that haven’t ended, removes you from other ongoing and upcoming rosters, anonymizes your profile, and removes your invites, memberships, and device tokens. Your phone number is cleared from your account record. See the <a href="privacy.html">Privacy Policy</a> for details. No email or phone call is needed for this in-app path — it is fully self-service inside the app. If you no longer have the app installed, you can <a href="delete-account.html">request account deletion without the app</a>.</p>
 
   <h2>Joinups and notifications</h2>
 
@@ -153,13 +153,13 @@
   <p>By design, your view of a Joinup's chat starts from the moment you joined it. Messages sent before you joined are not shown to you.</p>
 
   <h3>Who can see an anonymous Joinup's guest list?</h3>
-  <p>Anonymity covers who <em>created</em> the Joinup: people see how many are in, not whose idea it was. Everyone confirmed for a Joinup is a visible member of it either way.</p>
+  <p>Anonymity covers who <em>created</em> the Joinup: people see how many are in, not whose idea it was. Once it locks in and enough people are confirmed, everyone confirmed is shown by name.</p>
 
   <h3>How do I control notifications?</h3>
-  <p>You can enable or disable push notifications in your device's system settings for JoinUp, and adjust notification preferences (including quiet hours) in the app's Profile settings.</p>
+  <p>You can enable or disable push notifications in your device's system settings for JoinUp, and adjust notification preferences (including quiet hours) in the app's Profile settings. On Android, Google’s Firebase Cloud Messaging uses a device push token, a Firebase installation ID and the app version to deliver notifications. JoinUp registers a separate Expo push token and your app version when available. We do not use these identifiers for advertising.</p>
 
   <h3>Why does JoinUp ask for my location?</h3>
-  <p>To show Joinups near you and to search for venues, while the app is open — and, if you switch on arrival sharing for a particular Joinup, to show the people confirmed for that Joinup that you are on your way, until it ends. All of it is optional. On supported iPhone builds, choosing chat live location and allowing Always access shares your location with the current members of that chat for 15 minutes, 1 hour or 8 hours, including in the background with the system location indicator. Tap Stop sharing live location to stop updates on this phone; an offline Stop needs a retry to confirm server removal. Force-quitting interrupts updates.</p>
+  <p>With permission, JoinUp uses your location while open to show nearby plans and places. After you choose automatic sharing on a one-time notice and allow location access, opening a confirmed plan during its sharing window can start updates while JoinUp is open. People going and the JoinUp contact you choose for the plan can see your location. Choosing a JoinUp contact is not available yet. You can turn sharing off for one plan or for all plans. Automatic sharing stops when you turn it off, tap I'm here or the sharing window closes. It does not stop by itself when you arrive. When you choose to share live location with On my way, people going and the JoinUp contact you choose for this plan can see it. With permission on supported phones, updates can continue while JoinUp is in the background. Closing JoinUp from the app switcher stops updates, and your last location can stay visible until it expires. If background sharing is unavailable, updates need JoinUp open. On my way updates stop when JoinUp detects arrival, you tap Stop or I’m here, the plan or sharing window ends, or 2 hours pass after you tap On my way, whichever comes first. Trips also stop no later than 30 minutes after the scheduled start plus any reported delay, unless the trip starts after that time. Directions never shares your location. On iPhone, background updates need Always access. On Android, arrival sharing updates only while JoinUp is open. Sending a status alone does not start location sharing. Chat live location uses background location only when you choose to share and allow Always access on a supported iPhone build. Only the people in the chat when you start can see your point for the 15 minutes, 1 hour or 8 hours you choose. You can stop at any time. If Stop cannot reach the server, the last point can remain visible until expiry.</p>
 
   <h2>More</h2>
   <ul>

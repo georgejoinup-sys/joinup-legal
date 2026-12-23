@@ -9,6 +9,10 @@
             "comment": "Invite links: /join?h=<id>&code=<token> and /join?h=<id>#code=<token>&exp=<ms>. The path is exactly /join, so no wildcard; the query and fragment are left unspecified on purpose, which is what makes one entry cover both shapes. Never fold the query into this pattern - ? is a literal character in a path pattern and no path contains one."
           },
           {
+            "/": "/join/",
+            "comment": "Invite links with a trailing slash: /join/?h=<id>#code=<token>&exp=<ms>. Android claims /join/ exactly, so iOS claims the same exact path and nothing wider; no wildcard, because /join/x belongs to the web site."
+          },
+          {
             "/": "/recap/*",
             "comment": "Recap links: /recap/<uuid>. The id is in the PATH, so this entry needs the trailing /* that the /join entry must not have."
           },
